@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nbrown.org</title>
+<style>
+  :root{
+    --bg:#0f1115; --surface:#181a20; --ink:#e9eaee; --muted:#9a9ea8;
+    --line:#2a2d35; --accent:#8b8df6; --accent-ink:#0f1115;
+    --font:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;
+    font-family:var(--font);color:var(--ink);background:var(--bg);}
+  .wrap{max-width:960px;margin:0 auto;width:100%;padding:0 24px;}
+
+  /* title bar */
+  header{border-bottom:1px solid var(--line);}
+  .titlebar{display:flex;align-items:center;height:60px;}
+  .brand{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink);}
+
+  /* menu bar below the title */
+  .menubar{background:var(--surface);border-bottom:1px solid var(--line);}
+  .menubar .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px;}
+
+  /* bordered, clearly-clickable link */
+  .navbtn{display:inline-block;border:1px solid var(--accent);color:var(--accent);
+    text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 16px;border-radius:8px;
+    transition:background .15s,color .15s;}
+  .navbtn:hover{background:var(--accent);color:var(--accent-ink);}
+
+  main{flex:1;}
+
+  footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem;}
+</style>
+</head>
+<body>
+<header>
+  <div class="titlebar wrap">
+    <a href="/" class="brand">nbrown.org</a>
+  </div>
+</header>
+
+<div class="menubar">
+  <div class="wrap">
+    <!-- Update this URL once the Nick's Bank subdomain (or Render URL) is live. -->
+    <a href="https://nicksbank.nbrown.org" class="navbtn">Nick&rsquo;s Bank</a>
+  </div>
+</div>
+
+<main></main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Nick Brown</div>
+</footer>
+</body>
+</html>
